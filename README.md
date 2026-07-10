@@ -1,138 +1,55 @@
-![banner](https://github.com/omarel-kady/omarel-kady/blob/355ca4a9d87da59e2e7b405f5919c1686c4410f5/Omar%20Elkady%20(2).png)
-
-<h1 align="center">👋 Hi, I'm Omar Hassan</h1>
-
-<div align="center">
-  <img src="./omar.png" width="140" style="border-radius:50%;" alt="Omar Hassan Avatar"/>
-  <img src="./logo.png" width="120" alt="Omar Hassan Logo"/>
-</div>
-
-<p align="center">
-  🎓 <b>Business Information Systems Student</b> | 💻 <b>Full-Stack Developer</b><br>
-  🧭 <i>Transforming business strategy into software innovation.</i><br>
-  📍 Cairo, Egypt | 📧 <a href="mailto:omar.h.elkady@hotmail.com">omar.h.elkady@hotmail.com</a>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/omarelkadyy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/omarel-kady"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:omar.h.elkady@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
-
-
----
-
-## 🧠 About Me
-
-<div align="center">
-
-💡 Business-savvy full-stack developer passionate about **fintech, digital transformation, and data-driven innovation**.  
-📊 Bridging the gap between **business intelligence and software engineering** to deliver measurable outcomes.  
-⚙️ I love building systems that help **organizations make smarter, faster, data-informed decisions**.  
-
-🎯 Maintaining a **3.96 GPA** at AAST — thriving at the intersection of **business insight, analytics, and code**.  
-💼 Open to opportunities in **Digital Banking**, **Data Strategy**, and **Tech-Driven Consulting**.  
-☕ Fueled by espresso and a relentless pursuit of efficiency.
-
-</div>
-
----
-
-
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-🎓 **Bachelor’s in Business Information Systems**  
-<sub>Arab Academy for Science, Technology & Maritime Transport (AAST)</sub>  
-📅 *2022–2026* | 📈 *GPA: 3.96 / 4.0 (Excellent)*  
-
-</div>
-
----
-
-## ⚙️ Tech Stack
-
-### 🖥️ Frontend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react" /><br/>
-  <sub>HTML • CSS • Tailwind • Bootstrap • JavaScript • React</sub>
-</p>
-
-### ⚙️ Backend & Data
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,php,mysql" /><br/>
-  <sub>Node.js • Express • Python • PHP • MySQL</sub>
-</p>
-
-### 🧰 Tools & Collaboration
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" /><br/>
-  <sub>Git • GitHub • VSCode • Figma • Postman</sub>
-</p>
-
----
-
-## 🌟 Highlights & Impact
-
-✅ Built a **Banking API Simulation** — RESTful endpoints handling secure, real-world transaction flows.  
-✅ Designed an **Interactive BI Dashboard** integrating **Python + Tableau + Excel** for real-time KPIs.  
-✅ Delivered automation scripts improving **process accuracy by 30%** during internship tasks.  
-✅ Recognized with **Academic Excellence Awards (2024, 2025)** at AAST.  
-✅ Collaborated on a **Green Banking Initiative** under CIB’s Future Vest program.  
-✅ Continuously exploring **AI, Blockchain, and Cybersecurity** for data-driven business systems.
-
----
-
-## 📜 Certifications Snapshot
-
-| 🧠 Category | 🏅 Certifications |
-|-------------|------------------|
-| **Data & Tech** | SAS Data Literacy • Tableau BI (CFI) • Python (ITI) • Blockchain (EYouth) • CCNA (Cisco) • HP Cybersecurity |
-| **Banking & Finance** | SAS & CIB Digital Transformation • EBI Credit & Business Planning • LinkedIn Entrepreneurial Skills |
-| **Professional Skills** | Frankfurt School – Human-Centric Skills • HP LIFE – Effective Presentations • ALX Africa – AI Skills |
-
----
-
-## 🚀 Featured Projects
-
-| 🌐 Project | 💡 Description | 🧩 Tech |
-|------------|----------------|--------|
-| [📦 **Portfolio Website**](https://omarelkady.netlify.app/) | Personal site highlighting projects, experience, and design philosophy | React • Tailwind CSS |
-| [💰 **Bank API**](https://github.com/omarel-kady/bank-api) | RESTful API simulating real-world banking operations | Node.js • Express • MySQL |
-| [📊 **Data Dashboard**](https://github.com/omarel-kady/data-dashboard) | BI dashboard with interactive data visualizations & KPIs | Python • Tableau • Excel |
-
----
-
-## 🧭 Currently Exploring
-
-🌐 Digital Banking & Fintech Architecture  
-📊 Data-Driven Decision Systems  
-🧠 Business Analytics with AI  
-🔐 Blockchain & Secure Transactions  
-
----
-
-## 🏅 Awards & Recognition
-
-🏆 Certificate of Academic Excellence – AAST (2024, 2025)  
-🌱 Finalist – *Future Vest: The Green Leap* Innovation Challenge  
-💡 Recognized for delivering high-impact analytics solutions during internship rotations  
-
----
-
-## 🤝 Connect with Me
-
-<p align="center">
-  <a href="mailto:omar.h.elkady@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/omarelkadyy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/omarel-kady"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
----
-
-<p align="center">✨ <i>"Turning ideas into impact through code and creativity."</i> ✨</p>
+```text
+                                ,▄▄▄▓▓▓▓▓▓▓▄▄▄▄                                      omar@hassan ----------------------------------------------------------------
+                            .▄▓██████████████████▄▄                                  . OS: .................................................... Linux, Windows 11
+                           ▄██▓█████████████████████▄                                . Uptime: ....................................... 22 years, 7 months, 9 days
+                         ▄▓███████████████████████████▄,                             . Host: .............................. Arab Academy for Science & Technology
+                       ╓▓▓█▓████████████████████████████▌                            . Location: ........................................ Nasr City, Cairo, Egypt
+                      ╓▓▓▓▓▓█████▓▓▓█▓▓▓▓▓▓█▓████████████▄                           . Role: ............................ Software Engineer & Security Researcher
+                     ╓▓█▓▓██▓▓▓▓█▓▓▒▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓███████H                          . High School: ................................ Manara Boys' Language School
+                     ▓▓▓▓▓▓▒╢▒▒▒▒╠╠▒▒▒▒▒╢╠╨╠╠╢╬╢▒▀▓▓▓▓▓███▌                          . Education: .......................... BIS @ AASTMT (Excellent With Honors)
+                    ╓▓▓▓▓▒▒Ü░░░░░░░░░░░░░░░░░░░░Ü╜╠╬▒▒▒▓███_                         . GPA: .................................. 3.97/4.00 (Multiple 4.0 Semesters)
+                    ╫▓▓▓▒▒╠░░░░░░░░░░░░░░░░░░░░░░░░Ü╠╠╢▓▓▓▓⌐                         . Awards: .................................... Academic Excellence (4.0 GPA)
+                    ╫▓▓▒╬╢╠░░░░░░░░░░░░░░░░░░░░░░░░ÜÜ╠╠▒▓▓▓_                         
+                    ║▒▒▒Ñ╠Ü░░░░░░░░░░░░░░░░░░░░░░░ÜÜ╠╠╠╢▒▓▓_                         - Professional Experience --------------------------------------------------
+                    ▐▒▒╢Ü░░░░░░╗╦░░░░░░░░░░░░░░░░╠╠╠╠╠╠╠╢▓▌                          . CIB Egypt: ........................ Summer Intern ('24 & '25: Future Vest)
+                  ╔╠▒▒╢╢░░░▄▒▓▓▓▓▓▓▓▄╗░░░░░░╗Ñ╣▓▓▓▓▓▓▒▒╠╠▓▓╢N_                       . IctHub Egypt: .................................. Python Development Intern
+                  ╠╠╙╜▒Ñ░░▒▒╢▒╢╢╬▒▒▒▒▒╬░░░░╠╢▒▒▒▒▒▒╬╬▒▒▒╠▌╠╠╠_                       . ADCB: ................................. Summer Intern (Banking Operations)
+                  ╠H╔Ñ╫Ü░░Ü║▒▒▀▓█▓▀▀▒╬╠Ü░░░╠╠╫▒███Ö▀▓▒╠╠╠▒Ü░╢                        
+                  j]╜╜╬░░░╨╨Ü╠▒╠▒╢N╠╠╠╠Ü░░╙╠╠╠╠╢▒╠╢╢╠╠╠╠╠╢░░Ñ                        - Technical Skills ---------------------------------------------------------
+                  └]╠ÜÜ░░░░░░░╜╨╠╜ÜÜ╨Ü░░░░░░╨ÜÜÜ╨╨░ÜÜÜÜ╨╠╠╢ÑÑ                        . Languages.Programming: ........................ Python, JS, Java, PHP, SQL
+                   ░╠Ü]░░░░░░░░░░░░ÜÜÜ░░░░░░Ü╠ÜÜ░░░░░░░Ü╨╠╠╠⌐                        . Frameworks.Frontend: ........... React.js, Tailwind CSS, Bootstrap, jQuery
+                   `░░╠░░░░░░░░░░░░╠░░░░░░░░░Ü╙░░░░░░░░░Ü╠╠R                         . Frameworks.Backend: ......................... Node.js, FastAPI, Express.js
+                     ` ░░░░░░░░░░░╠╠░░░░░░░░░░ÜÜÜÜ░░░░░Ü╠D^                          . Frameworks.Mobile: ............................................... Flutter
+                       ░░░░░░░░╠╠╠╠╠╠Ü╠Ü╠╠░╠ÜÜ╠╠╠Ü╨░░Ü╠╠╠                            . Databases: ............................ MySQL, PostgreSQL, MongoDB, Oracle
+                       ╚░ÜÜÜÜ░Ü╠╠Ü░░░░░░░░░░░░░╠╠╠╜╠░╠╠╠Ñ                            . Database.BaaS: ........................................ Firebase, Supabase
+                       `ÜÜ╨Ü░░░╠╨╠▒╠╙╜╙╜╜╜╨╜╙╙║▒╠ÜÜÜ╠╠╠╠                             . DevOps & Cloud: ........................ Linux, Git, Docker, Redis, Celery
+                        └╠Ü╨ÜÜ░░░░╨Ü@N╦╔╓░╔Ü╨╠╨░ÜÜ░╠╠╠╠┘                             . Business.BI: ........................................... Power BI, Tableau
+                         ░╠ÜÜÜÜÜ░░░░░Ü░░░░░░╜░░░░╠╠╠╠╢`                              . Business.ERP: ....................................................... Odoo
+                        ▄░░╨ÜÜÜÜÜ░░░░░░░░≡Ü░░░░░╠╠╠╠╢N                               . Design & PM: ................................. Figma, Adobe XD, MS Project
+                      ╓█]░░░Ü╠╠╠ÜÜÜÜ░░░░░░░░░░░╠╠╠╠╠╠╠Ö▄                             
+                    ╓▓█▌║░░░Ü╨╠╠╠░░ÜÜÜ░░░░░░Ü╠╠╠╢╬Ü╨╠Ü╬▀█▄,                          - AI & Data Expertise ------------------------------------------------------
+                 ╓▄▓▓▓█_└Ü░░░Ü╨╠ÜÖ╩╢╠╠╠╠╠╠╠╠╠╢╬╠ÜÜÜÜ╠╠Ñ╙██▓▓▄▄µ                      . GenAI: ....................... Anthropic Claude, Google Gemini, NVIDIA NIM
+            ,▄▓▓▓▓▓▓▓▓█M ╫Ñ░░░ÜÜÜÜÜ╠░Ü╠╠▒▒╠╠B╨ÜÜ░░ÜÜ╠╫H]███▓█████▄▄                  . NLP & ML: .................... Sentence Transformers, Scikit-learn, TF-IDF
+        ,▄▓▓▓▓▓▓▓▓▓▓▓▓▓▌ `▓╢╦░ÜÜÜÜÜÜÜ╨ÜÜÜ╠╨ÜÜÜÜ░░░Ü╠╢▀,3████████████▓▄▄,             
+    ╓▄▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▌_ "▒╢╠ÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜÜ░░░Ü╠╫▌`»╠████▓▓█▓█████████▓▄,         - Featured Projects --------------------------------------------------------
+,╓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓   "▒╢╠Ü░░ÜÜÜÜÜÜÜÜ░Ü░░░ÜÜ╠▒▀`.¡║██▓██▓▓▓█████████████▓▄,     . Cypher Platform: ..................... AI-Powered Bug Bounty Platform (A+)
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░    ╠╬╠Ü░░ÜÜÜÜÜÜÜÜÜ░░░Ü╠▒M`_,»▐██▓███▓▓▓███████████████     . Cypher Auth: .................................... JWT, MFA, KYC, KYB, RBAC
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▌,    ┘╠╬Ñ░░ÜÜÜÜÜÜÜÜÜ░╠╫▒Ü░_ »»▐██▓███▓▓▓▓▓█▓▓▓▓▓▓▓▓▓█▓█     . CyberToolkit: ............................... CLI Network Auditing Toolkit
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▌░_ ___~"╠Ñ░░░░░Ü░ÜÜÜ╠▒▒Ü» _.»»╫█▓▓▓▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██     
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█░._ ___`,╙Ü╨Ü░░░░╠╠╠▒▒░╔╗╦ ,»░▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█▓     - Certifications & Training ------------------------------------------------
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓Ñ`___,╔╨▒R╦░░╙╙╜╢╬╩░╜░╨╜╜╠▒N¿░██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     . Cybersecurity: ......................... OWASP Top 10, CISCO CCNA, HP LIFE
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▌░,÷░░░░`╙░░,,░░░░╜░╦Ü░░░░░»░N███▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     . Artificial Intelligence: .............. ALX AiCE, Anthropic AI Masterclass
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█»░``»░``'`└]╜`````░░```░``»]╠██▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     . Software Engineering: ................. ITIDA GIGS, Mahara-Tech Node/React
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░,'»»░``,,»'_,``»``'`,``»»╠╫█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓     . Finance & Business: ................ CIB Finance, HSBC Job Sim, EBI Credit
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▌░░,»░░,`'`,⌐___'__,,``'»»░╠▓█▓▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      . Cloud & Data: ....................... SAS Data Literacy, EYouth Blockchain
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓»░,»░░'``'»H'┌░,,,`,»»'``»╫██▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░»░░,``',H_`~"`_,`»»```»╣█▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      - Personal -----------------------------------------------------------------
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▌░░»░░`'``»┐____'`,`'»```j▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      . Languages.Spoken: ....................... Arabic (Native), English, German
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█░░░»░``,''│____`_'```__'╠▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      . Soft Skills: ..................... Presentation, Public Speaking, Teamwork
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▌░░,``__`_└___``_______,╠██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░»`___'_:_____`______»╫██▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      - Contact ------------------------------------------------------------------
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█Ü░░`____'_ ______`_.,_╠▓█▓███▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      . Email: ......................................... omar.h.elkady@hotmail.com
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░`______H_______,,`'╠██▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      . LinkedIn: .................................................... omarel-kady
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓░░`__'___░___`,,'¡»`j╣█▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓      . GitHub: ................................................. omarhassanelkady
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀╜╙`___`__*_`_```````╙▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀      . Portfolio: ................................................. omarhassan.me
+```
