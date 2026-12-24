@@ -9,7 +9,7 @@
 ## whoami
 
 <p align="center">
-  <img src="assets/terminal-card.png" width="900" alt="Terminal card: Omar Hassan, full-stack developer in Cairo; BIS at AASTMT, class of 2026, first in class; the stack in more than one layer; what he is exploring now; Cypher, the graduation project" />
+  <img src="assets/terminal-card.svg" width="900" alt="Terminal card: Omar Hassan, full-stack developer in Cairo; BIS at AASTMT, class of 2026, first in class; the stack in more than one layer; what he is exploring now; Cypher, the graduation project" />
 </p>
 
 <details>
