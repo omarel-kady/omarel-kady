@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3400&pause=900&color=C49A5C&center=true&vCenter=true&width=700&height=38&lines=Business%20Information%20Systems%20graduate%20%C2%B7%20AASTMT%202026;Teaching%20assistant%2C%20College%20of%20Management%20and%20Technology;Back%20ends%2C%20databases%2C%20and%20the%20security%20around%20them" alt="Business Information Systems graduate, teaching assistant at AASTMT" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=2200&color=C49A5C&center=true&vCenter=true&width=700&height=38&lines=Business%20Information%20Systems%20graduate%20%C2%B7%20AASTMT%202026;Teaching%20assistant%2C%20College%20of%20Management%20and%20Technology;Back%20ends%2C%20databases%2C%20and%20the%20security%20around%20them" alt="Business Information Systems graduate, teaching assistant at AASTMT" />
 </div>
 
 <p align="center">
