@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b0b0c,100:241d14&height=170&section=header&text=Omar%20Hassan&fontSize=50&fontColor=f3eee4&fontAlignY=38&desc=Business%20Information%20Systems%20%C2%B7%20AASTMT%202026&descAlignY=62&descSize=15" alt="Omar Hassan" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b0b0c,100:241d14&height=170&section=header&text=Omar%20Hassan&fontSize=50&fontColor=f3eee4&fontAlignY=38&desc=Full-stack%20web%20developer&descAlignY=62&descSize=16" alt="Omar Hassan, full-stack web developer" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=2200&color=C49A5C&center=true&vCenter=true&width=700&height=38&lines=Business%20Information%20Systems%20graduate%20%C2%B7%20AASTMT%202026;Teaching%20assistant%2C%20College%20of%20Management%20and%20Technology;Back%20ends%2C%20databases%2C%20and%20the%20security%20around%20them" alt="Business Information Systems graduate, teaching assistant at AASTMT" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=2200&color=C49A5C&center=true&vCenter=true&width=700&height=38&lines=React%20and%20TypeScript%20on%20the%20front%2C%20Python%20and%20FastAPI%20behind%20it;BIS%20graduate%2C%20first%20in%20class%20of%202026%20%C2%B7%20teaching%20assistant%20at%20AASTMT;The%20business%20degree%20and%20the%20teaching%20are%20what%20make%20it%20more%20than%20code" alt="Full-stack web developer, React and TypeScript on the front, Python and FastAPI behind it" />
 </div>
 
 <p align="center">
-  I build the parts of a business system that have to hold: the schema, the back end, the permissions, the audit trail. Cypher, my graduation project, is where that work has gone furthest.
+  I build web applications end to end: the interface, the API, the schema behind it, and the permissions and audit trail that keep it honest. The BIS degree and the teaching keep the business side in view.
 </p>
 
 <p align="center">
@@ -27,9 +27,11 @@
   <a href="mailto:omar.h.elkady@hotmail.com"><img src="https://img.shields.io/badge/EMAIL-omar.h.elkady%40hotmail.com-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=gmail&logoColor=c49a5c" alt="Email" /></a>
 </p>
 
-## Cypher
+## Projects
 
-My graduation project, built with a teammate: a bug bounty and vulnerability disclosure platform for small and medium-sized companies in Egypt. A company opens itself to testing through a controlled programme. Researchers are vetted, sign an NDA and test inside a WireGuard sandbox rather than on the live estate, and every report, payout and audit entry stays on one PostgreSQL ledger. I designed the security layer.
+### Cypher
+
+My graduation project, built with a teammate: a bug bounty and vulnerability disclosure platform for small and medium-sized companies in Egypt. Eleven core modules, from access control (JWT multi-factor, role-based permissions, NDA-gated access) and identity verification with liveness checks, to a WireGuard sandbox where researchers test instead of on the live estate, LLM triage that flags duplicates and scores CVSS, and a PostgreSQL ledger that carries the payouts with audit logging over the whole chain. I designed the security layer. Python, FastAPI, PostgreSQL and React, A+ in both project courses.
 
 <p>
   <img src="https://img.shields.io/badge/Python-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Python" />
@@ -39,19 +41,36 @@ My graduation project, built with a teammate: a bug bounty and vulnerability dis
   <img src="https://img.shields.io/badge/Docker-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Docker" />
 </p>
 
-## Teaching
+### omarhassan.me
 
-Part-time teaching assistant at AASTMT's College of Management and Technology since September 2026. I take sections in Database Management, Network and Security, and Professional Ethics, plus an Office applications section covering Excel, Word, Access and PowerPoint. I also run the term-long team database project in Database Management, from MySQL and phpMyAdmin setup to ERD and SQL review.
+[omarhassan.me](https://www.omarhassan.me/) is mine as well: React and TypeScript on Vite, with the CSS written by hand. The CV, the project pages and the gallery all live there.
 
 ## Stack
 
+<p align="center"><b>Front end</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,react,docker,git&theme=dark" alt="Python, FastAPI, PostgreSQL, React, Docker, Git" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=js,ts,java,php,nodejs,mysql,mongodb&theme=dark" alt="JavaScript, TypeScript, Java, PHP, Node.js, MySQL, MongoDB" />
-  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css&theme=dark" alt="React, TypeScript, JavaScript, Tailwind, HTML, CSS" />
+</p>
+
+<p align="center"><b>Back end</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,php&theme=dark" alt="Python, FastAPI, Node.js, Express, PHP" />
+</p>
+
+<p align="center"><b>Data</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis" />
+  <img src="https://img.shields.io/badge/Oracle-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Oracle" />
+</p>
+
+<p align="center"><b>And the business side, where the numbers come from</b></p>
+<p align="center">
   <img src="https://img.shields.io/badge/Power%20BI-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Power BI" />
   <img src="https://img.shields.io/badge/Tableau-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Tableau" />
   <img src="https://img.shields.io/badge/Excel-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Excel" />
   <img src="https://img.shields.io/badge/Access-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Access" />
 </p>
+
+## Teaching
+
+Part-time teaching assistant at AASTMT's College of Management and Technology since September 2026. I take sections in Database Management, Network and Security, and Professional Ethics, plus an Office applications section covering Excel, Word, Access and PowerPoint, and I run the term-long team database project from MySQL and phpMyAdmin setup to ERD and SQL review.
