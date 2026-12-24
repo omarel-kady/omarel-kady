@@ -42,7 +42,7 @@ Cypher is a bug bounty and vulnerability disclosure platform for small and mediu
 Graduation project, defended in June 2026, built with one teammate. A+ in both project courses, and I designed the security layer.
 
 <p align="center">
-  <img src="assets/cypher.svg" width="846" alt="Cypher architecture, layer by layer: React client, FastAPI API, JWT multi-factor access control, KYC and NDA identity checks, a WireGuard testing sandbox, LLM triage with CVSS scoring, and a PostgreSQL payouts ledger with audit logging over the whole chain" />
+  <img src="assets/cypher-chain.svg" width="846" alt="Cypher architecture, layer by layer: React client, FastAPI API, JWT multi-factor access control, KYC and NDA identity checks, a WireGuard testing sandbox, LLM triage with CVSS scoring, and a PostgreSQL payouts ledger with audit logging over the whole chain" />
 </p>
 
 **Eleven modules, one chain of custody.** Every module exists to keep one thing true: the report, the identity and the money all point at the same record. That is what makes a bounty programme defensible when a company asks who tested what, when, and who was paid for it.
