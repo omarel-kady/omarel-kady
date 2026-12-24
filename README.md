@@ -27,11 +27,23 @@
   <a href="mailto:omar.h.elkady@hotmail.com"><img src="https://img.shields.io/badge/EMAIL-omar.h.elkady%40hotmail.com-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=gmail&logoColor=c49a5c" alt="Email" /></a>
 </p>
 
+<p align="center"><img src="assets/divider.svg" width="900" alt="" /></p>
+
+## whoami
+
+<p align="center">
+  <img src="assets/whoami.svg" width="820" alt="Terminal session: whoami, the stack by layer, what I am exploring, and contact details" />
+</p>
+
 ## Projects
 
 ### Cypher
 
 My graduation project, built with a teammate: a bug bounty and vulnerability disclosure platform for small and medium-sized companies in Egypt. Eleven core modules, from access control (JWT multi-factor, role-based permissions, NDA-gated access) and identity verification with liveness checks, to a WireGuard sandbox where researchers test instead of on the live estate, LLM triage that flags duplicates and scores CVSS, and a PostgreSQL ledger that carries the payouts with audit logging over the whole chain. I designed the security layer. Python, FastAPI, PostgreSQL and React, A+ in both project courses.
+
+<p align="center">
+  <img src="assets/cypher.svg" width="900" alt="Cypher architecture: React client, FastAPI API, JWT MFA and RBAC access, KYC and liveness identity checks, a WireGuard testing sandbox, LLM triage with CVSS scoring, and a PostgreSQL payouts ledger, with audit logging over the whole chain" />
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,react,docker&theme=dark" alt="Python, FastAPI, PostgreSQL, React, Docker" />
@@ -67,9 +79,41 @@ My graduation project, built with a teammate: a bug bounty and vulnerability dis
   <img src="https://api.iconify.design/simple-icons/microsoftaccess.svg?color=%23A4373A&height=48" height="48" alt="Access" />
 </p>
 
+The same thing, typed out:
+
+```ts
+const omar: Developer = {
+  name: "Omar Hassan",
+  role: "full-stack web developer",
+  based: "Cairo, Egypt",
+  education: "BIS, AASTMT, class of 2026 - first in class, 3.97 / 4.00",
+  teaches: ["Database Management", "Network and Security", "Professional Ethics"],
+  stack: {
+    frontEnd: ["React", "TypeScript", "Tailwind CSS"],
+    backEnd: ["Python", "FastAPI", "Node.js", "Express", "PHP"],
+    data: ["PostgreSQL", "MySQL", "MongoDB", "Oracle", "Redis"],
+    business: ["Power BI", "Tableau", "Excel", "Access"],
+  },
+  currentlyExploring: [
+    "digital banking and fintech",
+    "data and business intelligence",
+    "security",
+    "what AI is actually good for",
+  ],
+  links: {
+    site: "https://www.omarhassan.me",
+    cv: "https://www.omarhassan.me/assets/omar-hassan-cv.pdf",
+    linkedin: "https://www.linkedin.com/in/omarahassanelkady",
+    email: "omar.h.elkady@hotmail.com",
+  },
+};
+```
+
 ## Currently exploring
 
 Digital banking and fintech, data and business intelligence, security, and what AI is actually good for.
+
+<p align="center"><img src="assets/divider.svg" width="900" alt="" /></p>
 
 ## Teaching
 

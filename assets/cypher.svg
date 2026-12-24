@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="352" viewBox="0 0 900 352" role="img" aria-label="Cypher architecture: client, API, access control, identity checks, WireGuard testing sandbox, LLM triage, PostgreSQL payouts ledger, with audit logging across the chain">
+<rect x="0.5" y="0.5" width="899" height="351" rx="14" fill="#0b0b0c" stroke="#26262a"/>
+<text x="20" y="42" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="2.2" fill="#c49a5c">CYPHER · FUNCTIONAL ARCHITECTURE</text>
+<text x="880" y="42" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9a948b">11 core modules · graduation project, 2025–2026</text>
+<rect x="20" y="110" width="116" height="86" rx="10" fill="#141416" stroke="#26262a"/>
+<text x="78.0" y="132" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" letter-spacing="1.1" fill="#c49a5c">CLIENT</text>
+<text x="78.0" y="152" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f3eee4">React</text>
+<text x="78.0" y="168" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">interface and</text>
+<text x="78.0" y="181" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">submissions</text>
+<path d="M138 153.0 h4" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<path d="M138 149.6 l4.4 3.4 l-4.4 3.4" fill="none" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<rect x="144" y="110" width="116" height="86" rx="10" fill="#141416" stroke="#26262a"/>
+<text x="202.0" y="132" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" letter-spacing="1.1" fill="#c49a5c">API</text>
+<text x="202.0" y="152" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f3eee4">FastAPI</text>
+<text x="202.0" y="168" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">python services</text>
+<path d="M262 153.0 h4" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<path d="M262 149.6 l4.4 3.4 l-4.4 3.4" fill="none" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<rect x="268" y="110" width="116" height="86" rx="10" fill="#141416" stroke="#26262a"/>
+<text x="326.0" y="132" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" letter-spacing="1.1" fill="#c49a5c">ACCESS</text>
+<text x="326.0" y="152" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f3eee4">JWT · MFA</text>
+<text x="326.0" y="168" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">RBAC, NDA-gated</text>
+<text x="326.0" y="181" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">access</text>
+<path d="M386 153.0 h4" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<path d="M386 149.6 l4.4 3.4 l-4.4 3.4" fill="none" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<rect x="392" y="110" width="116" height="86" rx="10" fill="#141416" stroke="#26262a"/>
+<text x="450.0" y="132" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" letter-spacing="1.1" fill="#c49a5c">IDENTITY</text>
+<text x="450.0" y="152" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f3eee4">KYC · liveness</text>
+<text x="450.0" y="168" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">before a target</text>
+<text x="450.0" y="181" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">is shown</text>
+<path d="M510 153.0 h4" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<path d="M510 149.6 l4.4 3.4 l-4.4 3.4" fill="none" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<rect x="516" y="110" width="116" height="86" rx="10" fill="#141416" stroke="#26262a"/>
+<text x="574.0" y="132" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" letter-spacing="1.1" fill="#c49a5c">TESTING</text>
+<text x="574.0" y="152" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f3eee4">WireGuard</text>
+<text x="574.0" y="168" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">sandbox, never</text>
+<text x="574.0" y="181" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">the live estate</text>
+<path d="M634 153.0 h4" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<path d="M634 149.6 l4.4 3.4 l-4.4 3.4" fill="none" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<rect x="640" y="110" width="116" height="86" rx="10" fill="#141416" stroke="#26262a"/>
+<text x="698.0" y="132" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" letter-spacing="1.1" fill="#c49a5c">TRIAGE</text>
+<text x="698.0" y="152" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f3eee4">LLM</text>
+<text x="698.0" y="168" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">duplicates,</text>
+<text x="698.0" y="181" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">severity, CVSS</text>
+<path d="M758 153.0 h4" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<path d="M758 149.6 l4.4 3.4 l-4.4 3.4" fill="none" stroke="#c49a5c" stroke-width="1.4" opacity="0.75"/>
+<rect x="764" y="110" width="116" height="86" rx="10" fill="#141416" stroke="#26262a"/>
+<text x="822.0" y="132" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9" letter-spacing="1.1" fill="#c49a5c">PAYOUTS</text>
+<text x="822.0" y="152" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#f3eee4">PostgreSQL</text>
+<text x="822.0" y="168" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">ledger with</text>
+<text x="822.0" y="181" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="9.5" fill="#9a948b">payouts</text>
+<rect x="20" y="232" width="860" height="46" rx="10" fill="#141416" stroke="#c49a5c" stroke-opacity="0.45" stroke-dasharray="5 4"/>
+<text x="450.0" y="254" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12" fill="#f3eee4">audit logging over the whole chain</text>
+<text x="450.0" y="270" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9a948b">every state change written to the PostgreSQL ledger</text>
+<text x="20" y="316" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9a948b">Python, FastAPI, PostgreSQL and React. Built with one teammate; I designed the security layer.</text>
+<text x="880" y="316" text-anchor="end" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" fill="#9a948b">A+ in both project courses</text>
+</svg>
