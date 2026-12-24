@@ -35,19 +35,43 @@
   <img src="assets/whoami.svg" width="820" alt="Terminal session: whoami, the stack by layer, what I am exploring, and contact details" />
 </p>
 
-## Projects
+## Cypher
 
-### Cypher
+Cypher is a bug bounty and vulnerability disclosure platform for small and medium-sized companies in Egypt: a legal way to hack professionally, and a legal way to be told what is broken. A penetration test from a security firm costs more than a small company's IT budget for the year, so it never happens; a researcher who finds a hole has nowhere to take it, because reporting it politely is unrewarded and reporting it loudly is a crime. Cypher is the legal room in between. The company authorises the test in writing, the researcher is verified before they see anything, and both sides are covered by the terms of the programme.
 
-My graduation project, built with a teammate: a bug bounty and vulnerability disclosure platform for small and medium-sized companies in Egypt. Eleven core modules, from access control (JWT multi-factor, role-based permissions, NDA-gated access) and identity verification with liveness checks, to a WireGuard sandbox where researchers test instead of on the live estate, LLM triage that flags duplicates and scores CVSS, and a PostgreSQL ledger that carries the payouts with audit logging over the whole chain. I designed the security layer. Python, FastAPI, PostgreSQL and React, A+ in both project courses.
+Graduation project, defended in June 2026, built with one teammate. A+ in both project courses, and I designed the security layer.
 
 <p align="center">
-  <img src="assets/cypher.svg" width="900" alt="Cypher architecture: React client, FastAPI API, JWT MFA and RBAC access, KYC and liveness identity checks, a WireGuard testing sandbox, LLM triage with CVSS scoring, and a PostgreSQL payouts ledger, with audit logging over the whole chain" />
+  <img src="assets/cypher.svg" width="846" alt="Cypher architecture, layer by layer: React client, FastAPI API, JWT multi-factor access control, KYC and NDA identity checks, a WireGuard testing sandbox, LLM triage with CVSS scoring, and a PostgreSQL payouts ledger with audit logging over the whole chain" />
 </p>
+
+**Eleven modules, one chain of custody.** Every module exists to keep one thing true: the report, the identity and the money all point at the same record. That is what makes a bounty programme defensible when a company asks who tested what, when, and who was paid for it.
+
+| # | Module | # | Module |
+| --- | --- | --- | --- |
+| 01 | User management | 07 | Payment gateway |
+| 02 | Document verification | 08 | Payout ledger |
+| 03 | Programme and scope | 09 | Reputation system |
+| 04 | Report intake | 10 | WireGuard sandbox |
+| 05 | CVSS scoring | 11 | Audit logging |
+| 06 | Duplicate triage | | |
+
+**The security layer, the part I designed.**
+
+- **Identity before access.** KYC with a liveness check, NDA acceptance and an admin review, all before a target appears on the researcher's screen.
+- **Roles scoped to one programme.** JWT multi-factor authentication, and a role that belongs to a programme rather than to the platform.
+- **Nothing runs on the live estate.** Testing happens inside a WireGuard tunnel against a mirrored environment, so a find never becomes an outage.
+- **Triage that does not wait on a human queue.** An LLM flags duplicates, predicts severity and produces a CVSS score, which a triager confirms or overrides.
+- **Money that can be audited.** Payouts run through a PostgreSQL ledger: every movement is a row, and no row is edited in place.
+- **A trail over the whole chain.** Audit logging from sign-up to payout, so a company can answer who touched this, and when, without asking anyone.
+
+It is still running in public: **[cypher-seven-sigma.vercel.app](https://cypher-seven-sigma.vercel.app)** is the build that was demonstrated on stage.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,react,docker&theme=dark" alt="Python, FastAPI, PostgreSQL, React, Docker" />
 </p>
+
+## Other work
 
 ### omarhassan.me
 
@@ -108,6 +132,14 @@ const omar: Developer = {
   },
 };
 ```
+
+## How I build
+
+I build with AI in the loop, on top of the fundamentals rather than instead of them. The fundamentals came first, and they are the reason I can tell when the model is wrong: BIS at AASTMT, first in class with 3.97 / 4.00, the same material I now teach in Database Management and Network and Security, and an A+ in both of the Cypher project courses.
+
+- **The agent writes, I review.** GitHub Copilot's coding agent has opened pull requests against my own site; I read the diff, check the change on the running page, and merge what holds. Nothing lands because a model said so.
+- **Claude Code works against a written rulebook.** I keep a repository of rules, one checkpoint per task, and hooks that block an edit made without one, so an agent cannot change code without recording what it is doing and why.
+- **Then it ships.** Everything on this page was built, opened in a browser, and pushed, which is the only way to know it works.
 
 ## Currently exploring
 
