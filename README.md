@@ -1,138 +1,59 @@
-![banner](https://github.com/omarel-kady/omarel-kady/blob/355ca4a9d87da59e2e7b405f5919c1686c4410f5/Omar%20Elkady%20(2).png)
-
-<h1 align="center">👋 Hi, I'm Omar Hassan</h1>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0c,100:1c1a16&height=200&section=header&text=Omar%20Hassan&fontSize=52&fontColor=f3eee4&fontAlignY=34&desc=Business%20Information%20Systems%20%C2%B7%20AASTMT%202026&descAlignY=57&descSize=15&descColor=c49a5c&animation=fadeIn" alt="Omar Hassan" width="100%" />
+</div>
 
 <div align="center">
-  <img src="./omar.png" width="140" style="border-radius:50%;" alt="Omar Hassan Avatar"/>
-  <img src="./logo.png" width="120" alt="Omar Hassan Logo"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3400&pause=900&color=C49A5C&center=true&vCenter=true&width=820&height=40&lines=First%20in%20class%20of%202026%20%C2%B7%203.97%20%2F%204.00%20%C2%B7%20honours;Teaching%20assistant%2C%20AASTMT%20College%20of%20Management%20and%20Technology;Back%20ends%2C%20databases%2C%20and%20the%20security%20around%20them" alt="First in class of 2026, teaching assistant at AASTMT" />
 </div>
 
 <p align="center">
-  🎓 <b>Business Information Systems Student</b> | 💻 <b>Full-Stack Developer</b><br>
-  🧭 <i>Transforming business strategy into software innovation.</i><br>
-  📍 Cairo, Egypt | 📧 <a href="mailto:omar.h.elkady@hotmail.com">omar.h.elkady@hotmail.com</a>
+  Business Information Systems graduate from AASTMT in Cairo, first in the class of 2026. Part-time teaching assistant in the same college, and I build the parts of a business system that have to hold: the schema, the back end, the permissions, the audit trail.
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/omarelkadyy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/omarel-kady"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="mailto:omar.h.elkady@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img src="https://img.shields.io/badge/1st%20in%20class-2026-c49a5c?style=flat-square&labelColor=0b0b0c" alt="First in class, 2026" />
+  <img src="https://img.shields.io/badge/GPA-3.97%20%2F%204.00-c49a5c?style=flat-square&labelColor=0b0b0c" alt="GPA 3.97 / 4.00" />
+  <img src="https://img.shields.io/badge/Teaching%20assistant-AASTMT-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Teaching assistant, AASTMT" />
+  <img src="https://img.shields.io/badge/Based%20in-Cairo-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Based in Cairo" />
 </p>
 
+<p align="center">
+  <a href="https://www.omarhassan.me/"><img src="https://img.shields.io/badge/PORTFOLIO-omarhassan.me-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=googlechrome&logoColor=c49a5c" alt="Portfolio" /></a>
+  <a href="https://www.omarhassan.me/assets/omar-hassan-cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=adobeacrobatreader&logoColor=c49a5c" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/omarahassanelkady"><img src="https://img.shields.io/badge/LINKEDIN-omarahassanelkady-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=linkedin&logoColor=c49a5c" alt="LinkedIn" /></a>
+  <a href="mailto:omar.h.elkady@hotmail.com"><img src="https://img.shields.io/badge/EMAIL-omar.h.elkady%40hotmail.com-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=gmail&logoColor=c49a5c" alt="Email" /></a>
+</p>
 
+## Cypher
 
----
+My graduation project, built with a teammate: a bug bounty and vulnerability disclosure platform for small and medium-sized companies in Egypt. A company opens itself to testing through a controlled programme. Researchers are vetted, sign an NDA and test inside a WireGuard sandbox rather than on the live estate, and every report, payout and audit entry stays on one PostgreSQL ledger. I designed the security layer.
 
-## 🧠 About Me
+<p>
+  <img src="https://img.shields.io/badge/Python-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-c49a5c?style=flat-square&labelColor=0b0b0c" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-c49a5c?style=flat-square&labelColor=0b0b0c" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/React-c49a5c?style=flat-square&labelColor=0b0b0c" alt="React" />
+  <img src="https://img.shields.io/badge/Docker-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Docker" />
+  <img src="https://img.shields.io/badge/A%2B%20in%20both%20project%20courses-f3eee4?style=flat-square&labelColor=c49a5c" alt="A+ in both project courses" />
+</p>
+
+## Teaching
+
+Part-time teaching assistant at AASTMT's College of Management and Technology since September 2026. I take sections in Database Management, Network and Security, and Professional Ethics, plus an Office applications section covering Excel, Word, Access and PowerPoint. I also run the term-long team database project in Database Management, from MySQL and phpMyAdmin setup to ERD and SQL review.
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,react,docker,git&theme=dark" alt="Python, FastAPI, PostgreSQL, React, Docker, Git" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=js,ts,java,php,nodejs,mysql,mongodb&theme=dark" alt="JavaScript, TypeScript, Java, PHP, Node.js, MySQL, MongoDB" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Power%20BI-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Excel-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Excel" />
+  <img src="https://img.shields.io/badge/Access-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Access" />
+</p>
 
 <div align="center">
-
-💡 Business-savvy full-stack developer passionate about **fintech, digital transformation, and data-driven innovation**.  
-📊 Bridging the gap between **business intelligence and software engineering** to deliver measurable outcomes.  
-⚙️ I love building systems that help **organizations make smarter, faster, data-informed decisions**.  
-
-🎯 Maintaining a **3.96 GPA** at AAST — thriving at the intersection of **business insight, analytics, and code**.  
-💼 Open to opportunities in **Digital Banking**, **Data Strategy**, and **Tech-Driven Consulting**.  
-☕ Fueled by espresso and a relentless pursuit of efficiency.
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1a16,100:0b0b0c&height=110&section=footer&text=Cairo%2C%20Egypt&fontSize=16&fontColor=c49a5c&fontAlignY=72" alt="Cairo, Egypt" width="100%" />
 </div>
-
----
-
-
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-🎓 **Bachelor’s in Business Information Systems**  
-<sub>Arab Academy for Science, Technology & Maritime Transport (AAST)</sub>  
-📅 *2022–2026* | 📈 *GPA: 3.96 / 4.0 (Excellent)*  
-
-</div>
-
----
-
-## ⚙️ Tech Stack
-
-### 🖥️ Frontend Development
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,react" /><br/>
-  <sub>HTML • CSS • Tailwind • Bootstrap • JavaScript • React</sub>
-</p>
-
-### ⚙️ Backend & Data
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,python,php,mysql" /><br/>
-  <sub>Node.js • Express • Python • PHP • MySQL</sub>
-</p>
-
-### 🧰 Tools & Collaboration
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" /><br/>
-  <sub>Git • GitHub • VSCode • Figma • Postman</sub>
-</p>
-
----
-
-## 🌟 Highlights & Impact
-
-✅ Built a **Banking API Simulation** — RESTful endpoints handling secure, real-world transaction flows.  
-✅ Designed an **Interactive BI Dashboard** integrating **Python + Tableau + Excel** for real-time KPIs.  
-✅ Delivered automation scripts improving **process accuracy by 30%** during internship tasks.  
-✅ Recognized with **Academic Excellence Awards (2024, 2025)** at AAST.  
-✅ Collaborated on a **Green Banking Initiative** under CIB’s Future Vest program.  
-✅ Continuously exploring **AI, Blockchain, and Cybersecurity** for data-driven business systems.
-
----
-
-## 📜 Certifications Snapshot
-
-| 🧠 Category | 🏅 Certifications |
-|-------------|------------------|
-| **Data & Tech** | SAS Data Literacy • Tableau BI (CFI) • Python (ITI) • Blockchain (EYouth) • CCNA (Cisco) • HP Cybersecurity |
-| **Banking & Finance** | SAS & CIB Digital Transformation • EBI Credit & Business Planning • LinkedIn Entrepreneurial Skills |
-| **Professional Skills** | Frankfurt School – Human-Centric Skills • HP LIFE – Effective Presentations • ALX Africa – AI Skills |
-
----
-
-## 🚀 Featured Projects
-
-| 🌐 Project | 💡 Description | 🧩 Tech |
-|------------|----------------|--------|
-| [📦 **Portfolio Website**](https://omarelkady.netlify.app/) | Personal site highlighting projects, experience, and design philosophy | React • Tailwind CSS |
-| [💰 **Bank API**](https://github.com/omarel-kady/bank-api) | RESTful API simulating real-world banking operations | Node.js • Express • MySQL |
-| [📊 **Data Dashboard**](https://github.com/omarel-kady/data-dashboard) | BI dashboard with interactive data visualizations & KPIs | Python • Tableau • Excel |
-
----
-
-## 🧭 Currently Exploring
-
-🌐 Digital Banking & Fintech Architecture  
-📊 Data-Driven Decision Systems  
-🧠 Business Analytics with AI  
-🔐 Blockchain & Secure Transactions  
-
----
-
-## 🏅 Awards & Recognition
-
-🏆 Certificate of Academic Excellence – AAST (2024, 2025)  
-🌱 Finalist – *Future Vest: The Green Leap* Innovation Challenge  
-💡 Recognized for delivering high-impact analytics solutions during internship rotations  
-
----
-
-## 🤝 Connect with Me
-
-<p align="center">
-  <a href="mailto:omar.h.elkady@hotmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/omarelkadyy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/omarel-kady"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
----
-
-<p align="center">✨ <i>"Turning ideas into impact through code and creativity."</i> ✨</p>
