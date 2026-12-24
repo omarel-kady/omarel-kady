@@ -60,15 +60,15 @@ My graduation project, built with a teammate: a bug bounty and vulnerability dis
 <p align="center"><b>Data</b></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis" />
-  <img src="https://api.iconify.design/simple-icons/oracle.svg?color=%23c49a5c" height="48" alt="Oracle" />
+  <img src="https://api.iconify.design/simple-icons/oracle.svg?color=%23C74634" height="60" alt="Oracle" />
 </p>
 
 <p align="center"><b>And the business side, where the numbers come from</b></p>
 <p align="center">
-  <img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23c49a5c" height="44" alt="Power BI" />
-  <img src="https://api.iconify.design/simple-icons/tableau.svg?color=%23c49a5c" height="44" alt="Tableau" />
-  <img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23c49a5c" height="44" alt="Excel" />
-  <img src="https://api.iconify.design/simple-icons/microsoftaccess.svg?color=%23c49a5c" height="44" alt="Access" />
+  <img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23c49a5c" height="60" alt="Power BI" />
+  <img src="https://api.iconify.design/simple-icons/tableau.svg?color=%23c49a5c" height="60" alt="Tableau" />
+  <img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23c49a5c" height="60" alt="Excel" />
+  <img src="https://api.iconify.design/simple-icons/microsoftaccess.svg?color=%23c49a5c" height="60" alt="Access" />
 </p>
 
 ## Currently exploring
