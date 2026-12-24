@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  I build web applications end to end: the interface, the API, the schema behind it, and the permissions and audit trail that keep it honest. The BIS degree and the teaching keep the business side in view.
+  I work across the stack: the interface, the API, the schema underneath it, and the numbers on top. The BIS degree and the teaching keep the business side in view, and I am in no hurry to pick one layer and stay there.
 </p>
 
 <p align="center">
@@ -70,6 +70,10 @@ My graduation project, built with a teammate: a bug bounty and vulnerability dis
   <img src="https://img.shields.io/badge/Excel-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Excel" />
   <img src="https://img.shields.io/badge/Access-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Access" />
 </p>
+
+## Currently exploring
+
+Digital banking and fintech, data and business intelligence, security, and what AI is actually good for.
 
 ## Teaching
 
