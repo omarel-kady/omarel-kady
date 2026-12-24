@@ -3,18 +3,45 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=2200&color=C49A5C&center=true&vCenter=true&width=700&height=38&lines=React%20and%20TypeScript%20on%20the%20front%2C%20Python%20and%20FastAPI%20behind%20it;BIS%20graduate%2C%20first%20in%20class%20of%202026%20%C2%B7%20teaching%20assistant%20at%20AASTMT;The%20business%20degree%20and%20the%20teaching%20are%20what%20make%20it%20more%20than%20code" alt="Full-stack web developer, React and TypeScript on the front, Python and FastAPI behind it" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=2200&color=C49A5C&center=true&vCenter=true&width=700&height=38&lines=The%20interface%2C%20the%20API%2C%20the%20schema%20underneath%20it%2C%20and%20the%20numbers%20on%20top" alt="The interface, the API, the schema underneath it, and the numbers on top" />
 </div>
 
-<p align="center">
-  I work across the stack: the interface, the API, the schema underneath it, and the numbers on top. The BIS degree and the teaching keep the business side in view, and I am in no hurry to pick one layer and stay there.
-</p>
+## whoami
 
 <p align="center">
-  <img src="https://img.shields.io/badge/1st%20in%20class-2026-c49a5c?style=flat-square&labelColor=0b0b0c" alt="First in class, 2026" />
+  <img src="assets/terminal-card.png" width="900" alt="Terminal card: Omar Hassan, full-stack developer in Cairo; BIS at AASTMT, class of 2026, first in class; the stack in more than one layer; what he is exploring now; Cypher, the graduation project" />
+</p>
+
+<details>
+<summary>plain text</summary>
+
+```
+$ whoami
+Omar Hassan
+full-stack developer, Cairo
+
+$ cat about.txt
+BIS, AASTMT - class of 2026, first in class
+I teach what I studied: Database Management, Network and Security
+
+$ ls stacks/
+React, TypeScript, Python, FastAPI, Node, PHP
+PostgreSQL, MongoDB, Oracle, Redis
+more than one, and I'm still not picking
+
+$ cat now.txt
+fintech, data and BI, security, and what AI is actually good for
+
+$ cat cypher.txt
+graduation project: a bug bounty platform
+11 modules, I designed the security layer
+```
+
+</details>
+
+<p align="center">
   <img src="https://img.shields.io/badge/GPA-3.97%20%2F%204.00-c49a5c?style=flat-square&labelColor=0b0b0c" alt="GPA 3.97 / 4.00" />
   <img src="https://img.shields.io/badge/A%2B-graduation%20project-c49a5c?style=flat-square&labelColor=0b0b0c" alt="A+ graduation project" />
-  <img src="https://img.shields.io/badge/Cairo-Egypt-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Cairo, Egypt" />
 </p>
 
 <p align="center">
@@ -29,11 +56,6 @@
 
 <p align="center"><img src="assets/divider.svg" width="900" alt="" /></p>
 
-## whoami
-
-<p align="center">
-  <img src="assets/whoami.svg" width="820" alt="Terminal session: whoami, the stack by layer, what I am exploring, and contact details" />
-</p>
 
 ## Cypher
 
@@ -103,36 +125,6 @@ It is still running in public: **[cypher-seven-sigma.vercel.app](https://cypher-
   <img src="https://api.iconify.design/simple-icons/microsoftaccess.svg?color=%23A4373A&height=48" height="48" alt="Access" />
 </p>
 
-The same thing, typed out:
-
-```ts
-const omar: Developer = {
-  name: "Omar Hassan",
-  role: "full-stack web developer",
-  based: "Cairo, Egypt",
-  education: "BIS, AASTMT, class of 2026 - first in class, 3.97 / 4.00",
-  teaches: ["Database Management", "Network and Security", "Professional Ethics"],
-  stack: {
-    frontEnd: ["React", "TypeScript", "Tailwind CSS"],
-    backEnd: ["Python", "FastAPI", "Node.js", "Express", "PHP"],
-    data: ["PostgreSQL", "MySQL", "MongoDB", "Oracle", "Redis"],
-    business: ["Power BI", "Tableau", "Excel", "Access"],
-  },
-  currentlyExploring: [
-    "digital banking and fintech",
-    "data and business intelligence",
-    "security",
-    "what AI is actually good for",
-  ],
-  links: {
-    site: "https://www.omarhassan.me",
-    cv: "https://www.omarhassan.me/assets/omar-hassan-cv.pdf",
-    linkedin: "https://www.linkedin.com/in/omarahassanelkady",
-    email: "omar.h.elkady@hotmail.com",
-  },
-};
-```
-
 ## How I build
 
 I build with AI in the loop, on top of the fundamentals rather than instead of them. The fundamentals came first, and they are the reason I can tell when the model is wrong: BIS at AASTMT, first in class with 3.97 / 4.00, the same material I now teach in Database Management and Network and Security, and an A+ in both of the Cypher project courses.
@@ -140,10 +132,6 @@ I build with AI in the loop, on top of the fundamentals rather than instead of t
 - **The agent writes, I review.** GitHub Copilot's coding agent has opened pull requests against my own site; I read the diff, check the change on the running page, and merge what holds. Nothing lands because a model said so.
 - **Claude Code works against a written rulebook.** I keep a repository of rules, one checkpoint per task, and hooks that block an edit made without one, so an agent cannot change code without recording what it is doing and why.
 - **Then it ships.** Everything on this page was built, opened in a browser, and pushed, which is the only way to know it works.
-
-## Currently exploring
-
-Digital banking and fintech, data and business intelligence, security, and what AI is actually good for.
 
 <p align="center"><img src="assets/divider.svg" width="900" alt="" /></p>
 
