@@ -33,12 +33,8 @@
 
 My graduation project, built with a teammate: a bug bounty and vulnerability disclosure platform for small and medium-sized companies in Egypt. Eleven core modules, from access control (JWT multi-factor, role-based permissions, NDA-gated access) and identity verification with liveness checks, to a WireGuard sandbox where researchers test instead of on the live estate, LLM triage that flags duplicates and scores CVSS, and a PostgreSQL ledger that carries the payouts with audit logging over the whole chain. I designed the security layer. Python, FastAPI, PostgreSQL and React, A+ in both project courses.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-c49a5c?style=flat-square&labelColor=0b0b0c" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-c49a5c?style=flat-square&labelColor=0b0b0c" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/React-c49a5c?style=flat-square&labelColor=0b0b0c" alt="React" />
-  <img src="https://img.shields.io/badge/Docker-c49a5c?style=flat-square&labelColor=0b0b0c" alt="Docker" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgresql,react,docker&theme=dark" alt="Python, FastAPI, PostgreSQL, React, Docker" />
 </p>
 
 ### omarhassan.me
@@ -65,10 +61,10 @@ My graduation project, built with a teammate: a bug bounty and vulnerability dis
 
 <p align="center"><b>And the business side, where the numbers come from</b></p>
 <p align="center">
-  <img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23c49a5c&height=48" height="48" alt="Power BI" />
-  <img src="https://api.iconify.design/simple-icons/tableau.svg?color=%23c49a5c&height=48" height="48" alt="Tableau" />
-  <img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23c49a5c&height=48" height="48" alt="Excel" />
-  <img src="https://api.iconify.design/simple-icons/microsoftaccess.svg?color=%23c49a5c&height=48" height="48" alt="Access" />
+  <img src="https://api.iconify.design/simple-icons/powerbi.svg?color=%23F2C811&height=48" height="48" alt="Power BI" />
+  <img src="https://api.iconify.design/simple-icons/tableau.svg?color=%23E97627&height=48" height="48" alt="Tableau" />
+  <img src="https://api.iconify.design/simple-icons/microsoftexcel.svg?color=%23217346&height=48" height="48" alt="Excel" />
+  <img src="https://api.iconify.design/simple-icons/microsoftaccess.svg?color=%23A4373A&height=48" height="48" alt="Access" />
 </p>
 
 ## Currently exploring
