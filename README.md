@@ -47,7 +47,7 @@ graduation project: a bug bounty platform
 
 <p align="center">
   <a href="https://www.omarhassan.me/"><img src="https://img.shields.io/badge/PORTFOLIO-omarhassan.me-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=googlechrome&logoColor=c49a5c" alt="Portfolio" /></a>
-  <a href="https://www.omarhassan.me/assets/omar-hassan-cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=adobeacrobatreader&logoColor=c49a5c" alt="CV" /></a>
+  <a href="https://www.omarhassan.me/assets/omar-hassan-cv-69a05ab7.pdf"><img src="https://img.shields.io/badge/CV-PDF-c49a5c?style=for-the-badge&labelColor=0b0b0c&logo=adobeacrobatreader&logoColor=c49a5c" alt="CV" /></a>
 </p>
 
 <p align="center">
