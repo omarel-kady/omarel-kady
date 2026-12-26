@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">Cypher</title><desc id="d">Cypher, a bug bounty and vulnerability disclosure platform, shown as a connected path from program scope to report triage and payout.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0b0c"/><stop offset="1" stop-color="#211a10"/></linearGradient><radialGradient id="g"><stop stop-color="#c49a5c" stop-opacity=".26"/><stop offset="1" stop-color="#c49a5c" stop-opacity="0"/></radialGradient>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.mono{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.flow{stroke-dasharray:4 9;animation:run 7s linear infinite}.packet{animation:packet 5s ease-in-out infinite}.ring{transform-origin:1000px 130px;animation:orbit 18s linear infinite}
+@keyframes run{to{stroke-dashoffset:-91}}@keyframes packet{0%,12%{transform:translateX(0);opacity:0}20%,72%{opacity:1}90%,100%{transform:translateX(300px);opacity:0}}@keyframes orbit{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dashoffset:0}}
+</style></defs>
+<rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#bg)" stroke="#80623a"/>
+<circle cx="1000" cy="130" r="170" fill="url(#g)"/>
+<text x="48" y="55" class="mono" font-size="13" letter-spacing="2.5" fill="#c49a5c">PROJECT 01  /  SECURITY</text>
+<text x="45" y="122" font-size="54" font-weight="700" fill="#f3eee4">Cypher</text>
+<text x="48" y="165" font-size="23" fill="#c49a5c">Bug bounty · vulnerability disclosure</text>
+<text x="48" y="205" font-size="16" fill="#aaa39a">A legal path from authorized scope to responsible disclosure.</text>
+<g class="ring" fill="none" stroke="#c49a5c" stroke-opacity=".16"><circle cx="1000" cy="130" r="99"/><circle cx="1000" cy="130" r="74" stroke-dasharray="2 8"/></g>
+<path d="M711 132H1110" fill="none" stroke="#c49a5c" stroke-width="2" stroke-opacity=".6"/>
+<path d="M711 132H1110" fill="none" stroke="#f3d9aa" stroke-width="2" class="flow"/>
+<g class="packet"><circle cx="711" cy="132" r="5" fill="#f3eee4"/></g>
+<g class="packet" style="animation-delay:2.5s"><circle cx="711" cy="132" r="4" fill="#c49a5c"/></g>
+<g>
+  <rect x="694" y="84" width="112" height="96" rx="12" fill="#111111" stroke="#80623a"/><circle cx="713" cy="106" r="5" fill="#c49a5c"/><text x="750" y="137" class="mono" font-size="14" text-anchor="middle" fill="#f3eee4">PROGRAM</text><text x="750" y="158" font-size="12" text-anchor="middle" fill="#aaa39a">scope</text>
+  <rect x="846" y="84" width="112" height="96" rx="12" fill="#111111" stroke="#80623a"/><circle cx="865" cy="106" r="5" fill="#c49a5c"/><text x="902" y="137" class="mono" font-size="14" text-anchor="middle" fill="#f3eee4">REPORT</text><text x="902" y="158" font-size="12" text-anchor="middle" fill="#aaa39a">submission</text>
+  <rect x="998" y="84" width="112" height="96" rx="12" fill="#111111" stroke="#80623a"/><circle cx="1017" cy="106" r="5" fill="#c49a5c"/><text x="1054" y="137" class="mono" font-size="14" text-anchor="middle" fill="#f3eee4">TRIAGE</text><text x="1054" y="158" font-size="12" text-anchor="middle" fill="#aaa39a">review</text>
+</g>
+<text x="902" y="220" text-anchor="middle" font-size="14" fill="#aaa39a">Authorized testing · audit trail</text>
+</svg>

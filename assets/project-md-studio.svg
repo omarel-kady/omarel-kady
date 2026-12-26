@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">MD Studio</title><desc id="d">MD Studio, a Windows app that converts local files into Markdown, illustrated as documents passing through Arabic and English OCR to a Markdown file.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0b0c"/><stop offset="1" stop-color="#1c1912"/></linearGradient><radialGradient id="g"><stop stop-color="#c49a5c" stop-opacity=".22"/><stop offset="1" stop-color="#c49a5c" stop-opacity="0"/></radialGradient>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}.mono{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.dash{stroke-dasharray:4 8;animation:dash 8s linear infinite}.scan{transform-origin:915px 132px;animation:scan 4s ease-in-out infinite}.pulse{animation:pulse 5s ease-in-out infinite}
+@keyframes dash{to{stroke-dashoffset:-96}}@keyframes scan{0%,100%{transform:translateY(-12px);opacity:.65}50%{transform:translateY(16px);opacity:1}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.dash{stroke-dashoffset:0}}
+</style></defs>
+<rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#bg)" stroke="#80623a"/>
+<circle cx="932" cy="130" r="180" fill="url(#g)"/>
+<text x="48" y="55" class="mono" font-size="13" letter-spacing="2.5" fill="#c49a5c">PROJECT 02  /  LOCAL DOCUMENTS</text>
+<text x="45" y="122" font-size="54" font-weight="700" fill="#f3eee4">MD Studio</text>
+<text x="48" y="165" font-size="23" fill="#c49a5c">Local files → Markdown</text>
+<text x="48" y="205" font-size="16" fill="#aaa39a">Arabic + English OCR · files and folders · Obsidian vault</text>
+<!-- input file stack -->
+<g transform="translate(705 75)"><rect x="12" y="12" width="96" height="116" rx="10" fill="#171513" stroke="#5b4b33"/><rect x="6" y="6" width="96" height="116" rx="10" fill="#121110" stroke="#786142"/><rect width="96" height="116" rx="10" fill="#0f0f0e" stroke="#c49a5c"/><path d="M18 27h48M18 43h61M18 59h54M18 75h42" stroke="#c49a5c" stroke-width="4" stroke-linecap="round"/><text x="48" y="103" class="mono" font-size="12" text-anchor="middle" fill="#f3eee4">DOC · PDF</text></g>
+<path d="M820 132H884" fill="none" stroke="#c49a5c" stroke-width="2"/>
+<path d="M820 132H884" fill="none" stroke="#f3d9aa" stroke-width="2" class="dash"/>
+<rect x="879" y="81" width="112" height="102" rx="14" fill="#111110" stroke="#80623a"/><circle cx="935" cy="110" r="14" fill="none" stroke="#c49a5c" stroke-width="2" class="pulse"/><path d="M925 110h20M935 100v20" stroke="#c49a5c" stroke-width="2"/><text x="935" y="150" text-anchor="middle" class="mono" font-size="13" fill="#f3eee4">OCR</text><text x="935" y="169" text-anchor="middle" font-size="11" fill="#aaa39a">ara + eng</text>
+<path d="M991 132H1030" fill="none" stroke="#c49a5c" stroke-width="2"/><path d="M991 132H1030" fill="none" stroke="#f3d9aa" stroke-width="2" class="dash"/>
+<g transform="translate(1037 75)"><rect width="122" height="116" rx="10" fill="#0f0f0e" stroke="#c49a5c"/><path d="M18 28h80M18 44h65M18 60h73M18 76h57" stroke="#c49a5c" stroke-width="4" stroke-linecap="round"/><text x="61" y="103" class="mono" font-size="12" text-anchor="middle" fill="#f3eee4">.md</text></g>
+<text x="932" y="220" text-anchor="middle" font-size="14" fill="#aaa39a">Illustration, not a product screenshot</text>
+</svg>
